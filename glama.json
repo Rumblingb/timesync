@@ -1,0 +1,16 @@
+{
+  "name": "TimeSync",
+  "description": "Timezone converter, meeting scheduler, world clock, and DST calculator — all via MCP.",
+  "categories": ["time", "productivity", "utility"],
+  "pricing": {
+    "free": "50 calls/mo",
+    "pro": "$7/mo unlimited"
+  },
+  "endpoint": {
+    "type": "stdio",
+    "command": "python",
+    "args": ["-m", "server"]
+  },
+  "repository": "https://github.com/Rumblingb/timesync",
+  "homepage": "https://rumblingb.github.io/timesync"
+}
